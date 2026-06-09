@@ -10,6 +10,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Changed
 
 - Prefilled the form in the account balance management with the current cash balance
+- Disabled the selection of future dates in the account balance management
 - Grouped commodities and cryptocurrencies into the unknown bucket of the allocations by continent, country, currency, market and sector charts on the allocations page
 
 ### Fixed
